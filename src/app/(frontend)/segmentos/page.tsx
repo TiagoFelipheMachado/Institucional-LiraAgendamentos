@@ -10,7 +10,7 @@ const description =
 export const metadata: Metadata = {
   title: 'Segmentos | Lira Agendamentos',
   description,
-  openGraph: { title: 'Segmentos | Lira Agendamentos', description, images: [{ url: '/website-template-OG.webp' }] },
+  openGraph: { title: 'Segmentos | Lira Agendamentos', description, images: [{ url: '/og-lira.webp', width: 1200, height: 630, alt: 'Site da Lira Agendamentos' }] },
 }
 
 export default function SegmentosPage() {

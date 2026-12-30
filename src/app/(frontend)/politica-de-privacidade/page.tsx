@@ -15,10 +15,12 @@ const sections: LegalSection[] = [
     content: (
       <>
         <p>
-          A <strong>Lira Agendamentos</strong> (&quot;Lira&quot;, &quot;nós&quot;) oferece uma plataforma
-          SaaS de gestão de agendamentos para salões, barbearias, clínicas, estúdios e outros negócios
-          de serviços (&quot;Estabelecimentos&quot;). A plataforma é composta pelo painel web, pela página
-          pública de agendamento, pela API e pelo assistente virtual de atendimento via WhatsApp.
+          A plataforma <strong>Lira Agendamentos</strong> (&quot;Lira&quot;, &quot;nós&quot;) é oferecida
+          pela empresa <strong>VniciDigital</strong>, inscrita no CNPJ sob o nº{' '}
+          <strong>70.409.706/0001-97</strong>. A Lira é uma plataforma SaaS de gestão de agendamentos
+          para salões, barbearias, clínicas, estúdios e outros negócios de serviços
+          (&quot;Estabelecimentos&quot;). A plataforma é composta pelo painel web, pela página pública de
+          agendamento, pela API e pelo assistente virtual de atendimento via WhatsApp.
         </p>
         <p>Esta política se aplica a:</p>
         <ul>
@@ -44,7 +46,8 @@ const sections: LegalSection[] = [
       <>
         <p>
           Em relação aos dados das contas dos Estabelecimentos, cobrança da assinatura e visitantes do
-          site, a Lira atua como <strong>controladora</strong>.
+          site, a <strong>VniciDigital</strong> (CNPJ 70.409.706/0001-97), responsável pela Lira
+          Agendamentos, atua como <strong>controladora</strong>.
         </p>
         <p>
           Em relação aos dados dos clientes finais (agendamentos, histórico de atendimento e conversas
@@ -337,8 +340,10 @@ const sections: LegalSection[] = [
     title: 'Contato e encarregado (DPO)',
     content: (
       <p>
-        Dúvidas sobre esta política ou sobre o tratamento de dados pessoais podem ser enviadas ao
-        nosso encarregado pelo e-mail{' '}
+        A controladora dos dados tratados neste site e nas contas da plataforma é a{' '}
+        <strong>VniciDigital</strong>, CNPJ <strong>70.409.706/0001-97</strong>. Dúvidas sobre esta
+        política ou sobre o tratamento de dados pessoais podem ser enviadas ao nosso encarregado
+        pelo e-mail{' '}
         <a href="mailto:atendimento@liragenda.com.br">atendimento@liragenda.com.br</a> ou pela
         página de <a href="/contato">contato</a>.
       </p>
@@ -350,12 +355,14 @@ export default function PoliticaDePrivacidadePage() {
   return (
     <LiraLegalPage
       title="Política de Privacidade"
-      updatedAt="22 de outubro de 2026"
+      updatedAt="30 de dezembro de 2026"
       intro={
         <p>
-          Esta Política de Privacidade explica como a Lira Agendamentos trata dados pessoais no painel
-          de gestão, na página de agendamento online, na API e no atendimento automatizado via
-          WhatsApp, de acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).
+          Esta Política de Privacidade explica como a <strong>VniciDigital</strong>, inscrita no CNPJ
+          sob o nº <strong>70.409.706/0001-97</strong>, trata dados pessoais por meio da plataforma
+          Lira Agendamentos — no painel de gestão, na página de agendamento online, na API e no
+          atendimento automatizado via WhatsApp — de acordo com a Lei Geral de Proteção de Dados (Lei
+          nº 13.709/2018 — LGPD).
         </p>
       }
       sections={sections}

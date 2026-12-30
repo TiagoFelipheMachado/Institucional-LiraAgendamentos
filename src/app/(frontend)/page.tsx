@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: 'Lira Agendamentos | Gestão Inteligente & Atendimento com IA',
     description:
       'Plataforma SaaS White-Label de agendamento de serviços, atendimento ao cliente com IA e gestão de agenda para agências e salões.',
-    images: [{ url: '/website-template-OG.webp' }],
+    images: [{ url: '/og-lira.webp', width: 1200, height: 630, alt: 'Site da Lira Agendamentos' }],
   },
 }
 

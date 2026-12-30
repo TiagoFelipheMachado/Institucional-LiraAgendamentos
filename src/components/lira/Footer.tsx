@@ -99,7 +99,8 @@ export const LiraFooter: React.FC = () => {
             <span>Lira Agendamentos</span> •{' '}
             <span className="text-neutral-900 dark:text-white">
               Todos os direitos reservados © {new Date().getFullYear()}
-            </span>
+            </span>{' '}
+            • <span className="whitespace-nowrap">by VniciDigital</span>
           </div>
 
           <div className="flex items-center gap-6">

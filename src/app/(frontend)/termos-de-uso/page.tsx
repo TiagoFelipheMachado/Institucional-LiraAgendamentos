@@ -15,10 +15,11 @@ const sections: LegalSection[] = [
     content: (
       <p>
         Ao criar uma conta, contratar um plano ou usar qualquer funcionalidade da Lira Agendamentos
-        (&quot;Lira&quot;), você declara ter lido e concordado com estes Termos de Uso e com a{' '}
-        <a href="/politica-de-privacidade">Política de Privacidade</a>. Se você usa a plataforma em
-        nome de uma empresa, declara ter poderes para aceitá-los em nome dela. Se não concordar, não
-        utilize a plataforma.
+        (&quot;Lira&quot;), plataforma oferecida pela <strong>VniciDigital</strong>, inscrita no CNPJ
+        sob o nº <strong>70.409.706/0001-97</strong>, você declara ter lido e concordado com estes
+        Termos de Uso e com a <a href="/politica-de-privacidade">Política de Privacidade</a>. Se você
+        usa a plataforma em nome de uma empresa, declara ter poderes para aceitá-los em nome dela. Se
+        não concordar, não utilize a plataforma.
       </p>
     ),
   },
@@ -193,9 +194,10 @@ const sections: LegalSection[] = [
     title: 'Propriedade intelectual',
     content: (
       <p>
-        O software, a marca, o layout e os conteúdos da Lira pertencem à Lira Agendamentos. A
-        assinatura concede apenas uma licença de uso limitada, não exclusiva e intransferível durante
-        sua vigência. Os dados inseridos pelo Estabelecimento continuam sendo dele.
+        O software, a marca, o layout e os conteúdos da Lira pertencem à <strong>VniciDigital</strong>,
+        CNPJ <strong>70.409.706/0001-97</strong>. A assinatura concede apenas uma licença de uso
+        limitada, não exclusiva e intransferível durante sua vigência. Os dados inseridos pelo
+        Estabelecimento continuam sendo dele.
       </p>
     ),
   },
@@ -244,8 +246,10 @@ const sections: LegalSection[] = [
     title: 'Lei aplicável e contato',
     content: (
       <p>
-        Estes termos são regidos pelas leis da República Federativa do Brasil. Fica eleito o foro do
-        domicílio do Estabelecimento contratante para dirimir eventuais controvérsias. Dúvidas:{' '}
+        Estes termos são regidos pelas leis da República Federativa do Brasil. A prestadora da
+        plataforma Lira Agendamentos é a <strong>VniciDigital</strong>, CNPJ{' '}
+        <strong>70.409.706/0001-97</strong>. Fica eleito o foro do domicílio do Estabelecimento
+        contratante para dirimir eventuais controvérsias. Dúvidas:{' '}
         <a href="mailto:atendimento@liragenda.com.br">atendimento@liragenda.com.br</a>.
       </p>
     ),
@@ -256,12 +260,13 @@ export default function TermosDeUsoPage() {
   return (
     <LiraLegalPage
       title="Termos de Uso"
-      updatedAt="22 de outubro de 2026"
+      updatedAt="30 de dezembro de 2026"
       intro={
         <p>
           Estes Termos de Uso regulam o acesso e o uso da plataforma Lira Agendamentos — painel de
-          gestão, página de agendamento online, API e atendimento via WhatsApp — por Estabelecimentos,
-          seus colaboradores e clientes finais.
+          gestão, página de agendamento online, API e atendimento via WhatsApp — oferecida pela{' '}
+          <strong>VniciDigital</strong>, inscrita no CNPJ sob o nº <strong>70.409.706/0001-97</strong>,
+          por Estabelecimentos, seus colaboradores e clientes finais.
         </p>
       }
       sections={sections}

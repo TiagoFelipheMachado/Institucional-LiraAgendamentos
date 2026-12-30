@@ -2,13 +2,13 @@ import type { Metadata } from 'next'
 
 import type { Media, Page, Post, Config } from '../payload-types'
 
-import { mergeOpenGraph } from './mergeOpenGraph'
+import { mergeOpenGraph, OG_IMAGE_PATH } from './mergeOpenGraph'
 import { getServerSideURL } from './getURL'
 
 const getImageURL = (image?: Media | Config['db']['defaultIDType'] | null) => {
   const serverUrl = getServerSideURL()
 
-  let url = serverUrl + '/website-template-OG.webp'
+  let url = serverUrl + OG_IMAGE_PATH
 
   if (image && typeof image === 'object' && 'url' in image) {
     const ogUrl = image.sizes?.og?.url
@@ -27,8 +27,8 @@ export const generateMeta = async (args: {
   const ogImage = getImageURL(doc?.meta?.image)
 
   const title = doc?.meta?.title
-    ? doc?.meta?.title + ' | Payload Website Template'
-    : 'Payload Website Template'
+    ? doc?.meta?.title + ' | Lira Agendamentos'
+    : 'Lira Agendamentos'
 
   return {
     description: doc?.meta?.description,
@@ -38,6 +38,9 @@ export const generateMeta = async (args: {
         ? [
             {
               url: ogImage,
+              ...(ogImage.endsWith(OG_IMAGE_PATH)
+                ? { width: 1200, height: 630, alt: 'Site da Lira Agendamentos' }
+                : {}),
             },
           ]
         : undefined,

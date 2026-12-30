@@ -15,7 +15,7 @@ import { getServerSideURL } from '@/utilities/getURL'
 import { allowRequest, clientIp } from '@/utilities/lira/security'
 
 const generateTitle: GenerateTitle<Post | Page> = ({ doc }) => {
-  return doc?.title ? `${doc.title} | Payload Website Template` : 'Payload Website Template'
+  return doc?.title ? `${doc.title} | Lira Agendamentos` : 'Lira Agendamentos'
 }
 
 const generateURL: GenerateURL<Post | Page> = ({ doc }) => {

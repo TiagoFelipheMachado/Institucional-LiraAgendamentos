@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     title: 'Blog Lira Agendamentos',
     description:
       'Artigos e estratégias de gestão de agenda, atendimento inteligente e crescimento para espaços de beleza e saúde.',
-    images: [{ url: '/website-template-OG.webp' }],
+    images: [{ url: '/og-lira.webp', width: 1200, height: 630, alt: 'Site da Lira Agendamentos' }],
   },
 }
 

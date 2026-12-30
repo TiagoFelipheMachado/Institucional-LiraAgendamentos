@@ -8,7 +8,7 @@ const description =
 export const metadata: Metadata = {
   title: 'Sobre | Lira Agendamentos',
   description,
-  openGraph: { title: 'Sobre | Lira Agendamentos', description, images: [{ url: '/website-template-OG.webp' }] },
+  openGraph: { title: 'Sobre | Lira Agendamentos', description, images: [{ url: '/og-lira.webp', width: 1200, height: 630, alt: 'Site da Lira Agendamentos' }] },
 }
 
 const VALUES = [

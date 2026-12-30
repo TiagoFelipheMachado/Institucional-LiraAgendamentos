@@ -29,5 +29,6 @@ describe('LiraLandingPage composition (TDD)', () => {
     const html = renderToString(<LiraLandingPage />)
     expect(html).toContain('Cadeiras ocupadas')
     expect(html).toContain('Todos os direitos reservados')
+    expect(html).toContain('by VniciDigital')
   })
 })

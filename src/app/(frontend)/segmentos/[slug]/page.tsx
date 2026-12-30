@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   return {
     title,
     description: segment.metaDescription,
-    openGraph: { title, description: segment.metaDescription, images: [{ url: '/website-template-OG.webp' }] },
+    openGraph: { title, description: segment.metaDescription, images: [{ url: '/og-lira.webp', width: 1200, height: 630, alt: 'Site da Lira Agendamentos' }] },
   }
 }
 
